@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matthew Bousie, graduate software engineer</title>
+<meta name="description" content="Matthew Bousie is a First Class Computer Science graduate in South Wales. Scroll to take the site apart and see what's inside.">
+<link rel="canonical" href="https://matty.wales/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://matty.wales/">
+<meta property="og:title" content="Matthew Bousie, graduate software engineer">
+<meta property="og:description" content="First Class Computer Science graduate in South Wales. Take this site apart and see what's inside.">
+<meta property="og:image" content="https://matty.wales/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b4488">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="bench" aria-hidden="true">
+  <img id="poster" src="img/poster.webp" alt="" width="1400" height="1100" hidden>
+  <canvas id="scene"></canvas>
+</div>
+<div id="boxes"></div>
+
+<header>
+  <a class="mark" href="#top">matty.wales</a>
+  <nav aria-label="Profiles">
+    <a href="https://github.com/booyahbousay">GitHub</a>
+    <a href="https://www.linkedin.com/in/matthew-bousie-122b58249">LinkedIn</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="top">
+    <div class="copy">
+      <h1>Matthew <span>Bousie</span></h1>
+      <p class="lead">Graduate software engineer in South Wales, with a First in Computer Science from the University of Leicester.</p>
+      <p>I trained an AI model to find screws so a machine could take old electronics apart. Scroll, and this one comes apart too.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/matthew-bousie-122b58249">Message me on LinkedIn</a>
+        <button class="quiet" type="button" data-play hidden>Play the console</button>
+      </p>
+    </div>
+  </section>
+
+  <section id="screws">
+    <div class="copy">
+      <h2>First, find the screws</h2>
+      <p>My final-year project was an object detection model, built in PyTorch, that finds Phillips screws fastened into objects. It was made for an automatic unscrewing machine that supports the recycling of electronic waste.</p>
+      <p class="stat"><strong>Half</strong> <span>the error rate of similar work</span></p>
+      <p class="hint" data-3d hidden>Click the four screws to undo them. The boxes on this page are drawn for show, and the real model does the hard part.</p>
+    </div>
+  </section>
+
+  <section id="board" class="right">
+    <div class="copy">
+      <h2>What's on the board</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, Java, C++, JavaScript, SQL</dd></div>
+        <div><dt>Machine learning</dt><dd>PyTorch, object detection, model evaluation, data analytics</dd></div>
+        <div><dt>Web and back end</dt><dd>Flask, React, Node.js, Spring Boot, REST APIs, MongoDB</dd></div>
+        <div><dt>Tools</dt><dd>Git, Linux, Docker, Kubernetes, Postman, Aider</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="hackathon" class="right">
+    <div class="copy">
+      <h2>First place, in a random team</h2>
+      <p>At the IBM Hackathon at Leicester in 2024, I was put in a randomly assigned team. We built an app that helps international students meet others who speak their native language, and it won.</p>
+      <h3>My part</h3>
+      <ul>
+        <li>Designed the SQL database schema</li>
+        <li>Built the Flask back end and its REST API</li>
+        <li>Tested the whole system end to end with Postman</li>
+        <li>Presented it to the judges, including the technical decisions</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="mail">
+    <div class="copy">
+      <h2>An email server on a games console</h2>
+      <p>I got a working email server running on a legacy games console. That meant setting up and troubleshooting a networked service on old hardware with very little to spare.</p>
+      <p>This one was an independent project.</p>
+    </div>
+  </section>
+
+  <section id="parts" class="right">
+    <div class="copy">
+      <h2>The full parts list</h2>
+      <dl class="parts">
+        <div><dt>BSc Computer Science, First Class</dt><dd>University of Leicester, 2023 to 2026. I chose data analytics and two AI modules, covering everything from random forests to large language models.</dd></div>
+        <div><dt>Agile group project</dt><dd>We planned with a Scrum board, and everyone took a turn running it.</dd></div>
+        <div><dt>Crew member, McDonald's</dt><dd>December 2022 to February 2023. Fast-paced, customer-facing, and accurate with food and money.</dd></div>
+        <div><dt>How I work</dt><dd>Best with people who challenge my ideas. I own my part, and I can explain it to anyone in the room.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="copy">
+      <h2>Back together, and ready for work</h2>
+      <p class="lead">I'm looking for a graduate engineering role with varied, real-world projects.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/matthew-bousie-122b58249">Message me on LinkedIn</a>
+        <a class="quiet" href="https://github.com/booyahbousay">See my GitHub</a>
+      </p>
+      <div data-3d hidden>
+        <p class="hint">Or try the model's job yourself: 20 seconds, Phillips screws only.</p>
+        <p><button class="quiet" type="button" data-play hidden>Play Screw Spotter</button></p>
+      </div>
+      <p id="score" class="sr" role="status"></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

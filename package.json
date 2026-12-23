@@ -1,0 +1,10 @@
+{
+  "name": "matty.wales",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --legal-comments=linked --outfile=js/main.js",
+    "dev": "esbuild src/main.js --bundle --format=esm --outfile=js/main.js --servedir=. --watch"
+  },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "0.188.0" }
+}
